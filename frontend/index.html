@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">SkillBridge<span>AI</span></div>
+    <div>
+        <button onclick="showAuth('login')">Login</button>
+        <button class="primary"
+                onclick="showAuth('register')">
+            Get Started
+        </button>
+    </div>
+</nav>
+
+<main id="landing">
+
+    <section class="hero">
+        <div class="tag">
+            AI-POWERED CAREER INTELLIGENCE
+        </div>
+
+        <h1>Bridge the gap between<br>
+            <span>Education and Industry.</span>
+        </h1>
+
+        <p>
+            Discover your competencies, identify
+            professional skill gaps and build a
+            personalized career development roadmap.
+        </p>
+
+        <button class="primary"
+                onclick="showAuth('register')">
+            Start Your Career Analysis
+        </button>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h2 id="skillCount">--</h2>
+            <p>ESCO Competencies</p>
+        </div>
+
+        <div class="card">
+            <h2 id="jobCount">--</h2>
+            <p>Job Advertisements</p>
+        </div>
+
+        <div class="card">
+            <h2 id="occupationCount">--</h2>
+            <p>Professional Occupations</p>
+        </div>
+
+        <div class="card">
+            <h2 id="courseCount">--</h2>
+            <p>University Courses</p>
+        </div>
+    </section>
+
+    <section class="features">
+
+        <div class="card">
+            <h3>Resume Intelligence</h3>
+            <p>Extract competencies from your resume
+               using knowledge-aware analysis.</p>
+        </div>
+
+        <div class="card">
+            <h3>Academic Knowledge</h3>
+            <p>Connect your completed university
+               courses with industry competencies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Skill Gap Analysis</h3>
+            <p>Compare your existing knowledge
+               against occupational requirements.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personalized Roadmap</h3>
+            <p>Receive prioritized recommendations
+               to develop missing competencies.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<section id="authSection" class="auth-section hidden">
+
+    <div class="card auth-card">
+
+        <h2 id="authTitle">Login</h2>
+
+        <form id="authForm">
+
+            <input id="fullName"
+                   type="text"
+                   placeholder="Full name"
+                   class="hidden">
+
+            <input id="email"
+                   type="email"
+                   placeholder="Email address"
+                   required>
+
+            <input id="password"
+                   type="password"
+                   placeholder="Password"
+                   required>
+
+            <button class="primary" type="submit"
+                    id="authButton">
+                Login
+            </button>
+
+        </form>
+
+        <p id="authMessage"></p>
+
+        <button onclick="showLanding()">
+            Back to Home
+        </button>
+
+    </div>
+
+</section>
+
+<section id="dashboard" class="hidden">
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge AI</h2>
+
+        <button>Overview</button>
+        <button onclick="document.getElementById('resumeText').focus()">
+            Resume Analysis
+        </button>
+        <button onclick="document.getElementById('courses').scrollIntoView()">
+            University Courses
+        </button>
+        <button onclick="document.getElementById('analysisResults').scrollIntoView()">
+            Skill Gaps & Roadmap
+        </button>
+        <button onclick="logout()">Logout</button>
+
+    </aside>
+
+    <div class="workspace">
+
+        <h1 id="welcome">Student Dashboard</h1>
+        <p>Analyze your academic and professional knowledge.</p>
+
+        <div class="card">
+
+            <h2>1. Upload Your Resume</h2>
+
+            <input type="file"
+                   id="resumeFile"
+                   accept=".pdf,.docx,.txt">
+
+            <button onclick="uploadResume()">
+                Extract Resume
+            </button>
+
+            <textarea id="resumeText"
+                      placeholder="Upload or paste your resume here...">
+            </textarea>
+
+        </div>
+
+        <div class="card">
+
+            <h2>2. Completed University Courses</h2>
+
+            <div id="courses">
+                Loading courses...
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>3. Select Your Target Career</h2>
+
+            <input id="careerSearch"
+                   placeholder="Example: web developer">
+
+            <button onclick="searchCareers()">
+                Search Careers
+            </button>
+
+            <select id="occupation"></select>
+
+            <label for="weeklyHours">
+                Available learning hours per week
+            </label>
+
+            <input id="weeklyHours"
+                   type="number"
+                   value="10"
+                   min="1"
+                   max="80">
+
+<label for="analysisMethod">
+    Select AI Analysis Method
+</label>
+
+<select id="analysisMethod">
+
+    <option value="knowledge">
+        Knowledge-Based Matching
+    </option>
+
+    <option value="semantic">
+        Transformer Semantic Matching
+    </option>
+
+    <option value="hybrid" selected>
+        SkillBridge Hybrid AI
+    </option>
+
+</select>
+
+<p>
+    Hybrid AI combines structured ESCO knowledge
+    with transformer-based semantic matching.
+</p>
+
+            <button class="primary"
+                    onclick="analyzeProfile()">
+                Analyze My Skill Gaps
+            </button>
+
+        </div>
+
+        <div id="analysisResults"></div>
+
+    </div>
+
+</section>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

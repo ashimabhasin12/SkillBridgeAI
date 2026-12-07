@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>University Analytics | SkillBridge AI</title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SkillBridge<span>AI</span></div>
+    <button onclick="location.href='/app'">
+        Student Portal
+    </button>
+</nav>
+
+<div class="workspace">
+
+    <div class="tag">
+        ACADEMIC INTELLIGENCE PLATFORM
+    </div>
+
+    <h1>University Analytics Dashboard</h1>
+
+    <p>Thompson Rivers University — Computing Science</p>
+
+    <section class="stats">
+
+        <div class="card">
+            <h2 id="courseCount">--</h2>
+            <p>University Courses</p>
+        </div>
+
+        <div class="card">
+            <h2 id="jobCount">--</h2>
+            <p>Job Advertisements</p>
+        </div>
+
+        <div class="card">
+            <h2 id="skillCount">--</h2>
+            <p>ESCO Competencies</p>
+        </div>
+
+    </section>
+
+    <div class="card">
+
+        <h2>Curriculum Alignment Analysis</h2>
+
+        <p>
+            Compare academic knowledge with
+            professional occupational requirements.
+        </p>
+
+        <input id="careerSearch"
+               value="web developer"
+               placeholder="Search occupation">
+
+        <button onclick="searchCareers()">
+            Search Occupations
+        </button>
+
+        <select id="occupation"></select>
+
+        <button class="primary"
+                onclick="analyzeCurriculum()">
+            Analyze Curriculum
+        </button>
+
+    </div>
+
+    <div id="results"></div>
+
+    <div class="card">
+
+        <h2>Job Advertisement Distribution</h2>
+
+        <p>
+            Historical job titles from our
+            employer dataset.
+        </p>
+
+        <div id="jobDemand"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>University Course Knowledge Base</h2>
+
+        <div id="courseList"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/university.js"></script>
+
+</body>
+</html>

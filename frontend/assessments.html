@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Competency Assessments | SkillBridge AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">SkillBridge<span>AI</span></div>
+
+    <button onclick="location.href='/app'">
+        Student Dashboard
+    </button>
+
+</nav>
+
+<div class="workspace">
+
+    <div class="tag">COMPETENCY DEVELOPMENT</div>
+
+    <h1>Assessment Center</h1>
+
+    <p>
+        Test your knowledge, identify weaknesses
+        and track your learning progress.
+    </p>
+
+    <div class="card">
+
+        <h2>Select a Competency</h2>
+
+        <select id="skill"></select>
+
+        <button class="primary"
+                onclick="startQuiz()">
+            Start Assessment
+        </button>
+
+    </div>
+
+    <div id="quiz"></div>
+
+    <div id="results"></div>
+
+    <div class="card">
+
+        <h2>Assessment History</h2>
+
+        <div id="history"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/assessments.js"></script>
+
+</body>
+</html>

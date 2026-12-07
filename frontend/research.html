@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Research Lab | SkillBridge AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">SkillBridge<span>AI</span></div>
+
+    <div>
+        <button onclick="location.href='/app'">
+            Student Portal
+        </button>
+
+        <button onclick="location.href='/university'">
+            University Portal
+        </button>
+
+        <button onclick="location.href='/employer'">
+            Industry Portal
+        </button>
+    </div>
+
+</nav>
+
+<div class="workspace">
+
+    <div class="tag">AI RESEARCH LABORATORY</div>
+
+    <h1>Research & Experimental Evaluation</h1>
+
+    <p>
+        Investigating the effectiveness of AI
+        in identifying academic and industry
+        competency gaps.
+    </p>
+
+    <div id="statistics" class="stats"></div>
+
+    <div class="card">
+
+        <h2>Research Question</h2>
+
+        <p>
+            Can AI identify and bridge the gap
+            between knowledge acquired through
+            university education and competencies
+            required by employers?
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Comparative AI Models</h2>
+
+        <div id="models"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Research Experiments</h2>
+
+        <div id="experiments"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Experimental Results</h2>
+
+        <button onclick="loadResults()">
+            Refresh Results
+        </button>
+
+        <button class="primary"
+                onclick="exportResults()">
+            Export Results CSV
+        </button>
+
+        <div id="results"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Model Performance Comparison</h2>
+
+        <div id="performance"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/research.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Industry Analytics | SkillBridge AI</title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">SkillBridge<span>AI</span></div>
+
+    <div>
+        <button onclick="location.href='/app'">
+            Student Portal
+        </button>
+
+        <button onclick="location.href='/university'">
+            University Portal
+        </button>
+    </div>
+
+</nav>
+
+<div class="workspace">
+
+    <div class="tag">
+        INDUSTRY INTELLIGENCE PLATFORM
+    </div>
+
+    <h1>Employer Analytics Dashboard</h1>
+
+    <p>
+        Discover industry competencies and compare
+        employer demand with university knowledge.
+    </p>
+
+    <section class="stats">
+
+        <div class="card">
+            <h2 id="jobCount">--</h2>
+            <p>Job Advertisements</p>
+        </div>
+
+        <div class="card">
+            <h2 id="titleCount">--</h2>
+            <p>Unique Job Titles</p>
+        </div>
+
+        <div class="card">
+            <h2 id="occupationCount">--</h2>
+            <p>ESCO Occupations</p>
+        </div>
+
+        <div class="card">
+            <h2 id="technologyCount">--</h2>
+            <p>Tracked Competencies</p>
+        </div>
+
+    </section>
+
+    <div class="card">
+
+        <h2>Industry Skill Demand</h2>
+
+        <input id="jobSearch"
+               placeholder="Filter by job title or leave empty">
+
+        <button class="primary"
+                onclick="runAnalysis()">
+            Analyze Industry Requirements
+        </button>
+
+        <p id="status"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Most Requested Competencies</h2>
+
+        <div id="skillDemand"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Academic and Industry Alignment</h2>
+
+        <div id="gapResults"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Explore Job Advertisements</h2>
+
+        <div id="jobResults"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/employer.js"></script>
+
+</body>
+</html>
