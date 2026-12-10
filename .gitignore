@@ -53,3 +53,7 @@ Thumbs.db
 datasets/raw/
 uploads/
 *.log
+/Course_Outlines.zip
+/final_research_figures.zip
+/tru_curriculum.csv
+/tru_curriculum_comp.csv
