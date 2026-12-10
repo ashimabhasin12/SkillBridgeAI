@@ -18,3 +18,38 @@ ai_engine/cache/
 results/
 .vscode/
 .DS_Store
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Databases
+*.sqlite3
+*.db
+
+# Model weights and caches
+*.safetensors
+*.gguf
+*.pt
+.cache/
+
+# Raw datasets and personal information
+datasets/raw/
+uploads/
+*.log

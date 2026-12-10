@@ -1,0 +1,7 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "SkillBridgeAI"
+authors:
+  - family-names: Bhasin
+    given-names: Ashima
+repository-code: "https://github.com/ashimabhasin12/SkillBridgeAI"

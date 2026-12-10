@@ -189,22 +189,41 @@ requires separate validation.
 
 ## Experimental Evaluation
 
-| ID | Experiment |
-|----|------------|
-| 1 | SkillSpan competency detection |
-| 2 | ESCO semantic competency matching |
-| 3 | Academic-industry alignment |
-| 4 | Student competency coverage |
-| 5 | Recommendation consistency |
-| 6 | System functionality and performance |
-| 7 | Standalone LLM comparison |
-| 8 | RAG-enhanced LLM comparison |
-| 9 | Factual grounding and unsupported claims |
-| 10 | Personalized recommendation quality |
+| Experiment | Research objective | Results |
+|---|---|---|
+| 1 | Competency detection | Hybrid skill detection evaluation |
+| 2 | Semantic competency ranking | 48.47% Accuracy@1; 76.18% Recall@5 |
+| 3 | Curriculum alignment | 45.90% competency coverage; 68.51% demand-weighted coverage |
+| 4 | ESCO and OaSIS competency mapping | 500 student profiles evaluated |
+| 5 | Recommendation consistency | 184/184 automated checks passed |
+| 6 | System functionality | 51/51 tests passed |
+| 7 | CareerCorpus résumé analysis | 302 records evaluated |
+| 8 | Comparative LLM evaluation | Three locally hosted models evaluated |
+| 9 | RAG ablation analysis | 204/204 generations completed |
 
-Experiments 7-10 reuse generated LLM responses
-to evaluate multiple research dimensions.
+## Extended Research Contributions
 
+- Supervised competency reranking.
+- Integration of European ESCO and Canadian OaSIS occupational knowledge.
+- Academic curriculum and historical employer demand alignment.
+- Résumé analysis using CareerCorpus.
+- Comparative evaluation of Qwen3, Llama 3.2 and Gemma 3.
+- Baseline, ESCO, OaSIS and combined RAG configurations.
+- Citation identifier auditing and computational performance analysis.
+
+## Latest Research Findings
+
+- Full résumé evidence increased the number of records with mapped competencies from 272 to 298 out of 302.
+- The expanded curriculum analysis identified evidence for 28 of 61 industry competencies.
+- All 204 LLM generation requests completed successfully.
+- The expanded citation audit detected recognizable source identifiers in 85.62% of RAG responses.
+- All 14 recommendation test scenarios passed automated structural validation.
+
+## Research Status
+
+The experimental framework has been implemented and evaluated. Full recommendation-quality scoring, independent occupational mapping validation and educational effectiveness evaluation remain pending.
+
+Competency coverage represents available matching evidence rather than demonstrated proficiency. Citation identifier validity does not establish factual correctness.
 ## Verified Results
 
 ### Experiment 1: SkillSpan Detection

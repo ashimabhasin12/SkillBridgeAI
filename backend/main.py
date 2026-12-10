@@ -3,12 +3,12 @@ import sys
 import sqlite3
 import io
 from pathlib import Path
-
+from backend.canada import router as canada_router
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from pydantic import BaseModel, Field
 from pypdf import PdfReader
 from docx import Document
-
+from backend.version2 import router as version2_router
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "database" / "skillbridge.db"
@@ -314,7 +314,7 @@ def research_results():
     return [dict(row) for row in rows]
 from backend.auth import router as auth_router
 app.include_router(auth_router)
-
+app.include_router(version2_router)
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 
@@ -332,10 +332,9 @@ def frontend_page():
 
 from backend.reports import router as reports_router
 app.include_router(reports_router)
-
 from backend.university import router as university_router
 app.include_router(university_router)
-
+app.include_router(canada_router)
 @app.get("/university")
 def university_page():
     return FileResponse(
@@ -384,4 +383,10 @@ app.include_router(assessments_router)
 def assessments_page():
     return FileResponse(
         ROOT / "frontend" / "assessments.html"
+    )
+
+@app.get("/canada")
+def canada_page():
+    return FileResponse(
+        str(ROOT / "frontend" / "canada.html")
     )
