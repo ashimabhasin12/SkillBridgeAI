@@ -1,0 +1,2 @@
+total_tests,passed_tests,failed_tests,test_pass_rate,mean_response_time_seconds,median_response_time_seconds,maximum_response_time_seconds,full_llm_generation_tested,browser_testing_performed,official_curriculum_verified
+51,51,0,100.0,0.49168823529411765,0.014,17.566,False,False,False
