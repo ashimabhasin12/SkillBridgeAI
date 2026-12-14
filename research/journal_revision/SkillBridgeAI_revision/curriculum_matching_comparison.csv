@@ -1,0 +1,13 @@
+configuration,method,skill_group,courses,competencies,covered,coverage_pct,weighted_coverage_pct
+comp_outcomes,V4 alias-inclusive,technology,18,45,5,11.11,27.97
+comp_outcomes,Exact label only,technology,18,45,3,6.67,10.5
+comp_outcomes,V4 alias-inclusive,transferable,18,16,8,50.0,81.47
+comp_outcomes,Exact label only,transferable,18,16,6,37.5,61.44
+comp_outcomes,V4 alias-inclusive,all,18,61,13,21.31,38.34
+comp_outcomes,Exact label only,all,18,61,9,14.75,20.37
+comp_full,V4 alias-inclusive,technology,18,45,15,33.33,63.74
+comp_full,Exact label only,technology,18,45,14,31.11,58.44
+comp_full,V4 alias-inclusive,transferable,18,16,8,50.0,81.47
+comp_full,Exact label only,transferable,18,16,7,43.75,79.49
+comp_full,V4 alias-inclusive,all,18,61,23,37.7,67.17
+comp_full,Exact label only,all,18,61,21,34.43,62.52

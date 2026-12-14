@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=0.25,nodesep=0.35,ranksep=0.4,label="Evidence-based curriculum mapping: two examples",labelloc=t,fontname="DejaVu Sans",fontsize=20];
+ node [shape=box,style="rounded,filled",fillcolor="#F1F5F9",color="#475569",fontname="DejaVu Sans",fontsize=11,margin="0.18,0.12"];
+ edge [color="#64748B",fontname="DejaVu Sans",fontsize=10];
+ a [label="COMP 2680 • Learning outcomes\nDesign and develop a web project\nusing iterative development."]; b [label="COMP 3520 • Topics\nAgile software development"];
+ c [label="Target: Web Development\nEquivalent activity phrase"]; d [label="Target: Scrum\nRelated but not equivalent"];
+ e [label="V4: covered\nExact label: not supported by this excerpt",fillcolor="#E2F0E9"]; f [label="V4: not covered\nRelated evidence only",fillcolor="#FFF1D6"];
+ g [label="Count under V4 alias rule\nSubject to author review"]; h [label="Do not count as Scrum\nSubject to author review"];
+ {rank=same;a;b} {rank=same;c;d} {rank=same;e;f} {rank=same;g;h} a->c->e->g; b->d->f->h;
+}

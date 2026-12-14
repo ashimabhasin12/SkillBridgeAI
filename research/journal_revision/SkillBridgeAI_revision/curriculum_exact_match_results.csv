@@ -1,0 +1,123 @@
+configuration,skill_group,skill,job_advertisements,academic_coverage,supporting_courses
+comp_outcomes,technology,SQL,536,False,
+comp_outcomes,technology,JavaScript,506,False,
+comp_outcomes,transferable,communication,390,True,COMP 3270; COMP 3450
+comp_outcomes,technology,HTML,365,False,
+comp_outcomes,technology,Java,308,True,COMP 1130; COMP 1230; COMP 2230
+comp_outcomes,technology,React,268,False,
+comp_outcomes,technology,CSS,263,False,
+comp_outcomes,technology,Web Development,233,False,
+comp_outcomes,technology,PHP,207,False,
+comp_outcomes,transferable,problem solving,191,False,
+comp_outcomes,technology,Git,181,False,
+comp_outcomes,transferable,teamwork,172,True,COMP 3520
+comp_outcomes,technology,MySQL,164,False,
+comp_outcomes,technology,Python,151,True,COMP 2210
+comp_outcomes,technology,C#,130,False,
+comp_outcomes,technology,Agile,105,False,
+comp_outcomes,technology,PostgreSQL,99,False,
+comp_outcomes,technology,Angular,97,False,
+comp_outcomes,technology,TypeScript,76,False,
+comp_outcomes,transferable,analytical thinking,73,False,
+comp_outcomes,technology,Node.js,67,False,
+comp_outcomes,technology,REST API,64,False,
+comp_outcomes,technology,AWS,57,False,
+comp_outcomes,technology,Bootstrap,48,False,
+comp_outcomes,technology,WordPress,41,False,
+comp_outcomes,technology,Vue.js,38,False,
+comp_outcomes,transferable,interpersonal communication,36,False,
+comp_outcomes,technology,Docker,35,False,
+comp_outcomes,technology,Scrum,35,False,
+comp_outcomes,transferable,time management,35,False,
+comp_outcomes,transferable,project management,35,True,COMP 3520; COMP 4910
+comp_outcomes,technology,Kubernetes,33,False,
+comp_outcomes,technology,JSON,31,False,
+comp_outcomes,technology,C++,29,False,
+comp_outcomes,transferable,leadership,27,True,COMP 3520
+comp_outcomes,technology,MongoDB,26,False,
+comp_outcomes,transferable,written communication,25,False,
+comp_outcomes,transferable,critical thinking,23,True,COMP 2160; COMP 2680
+comp_outcomes,transferable,oral communication,22,False,
+comp_outcomes,technology,AJAX,21,False,
+comp_outcomes,technology,XML,21,False,
+comp_outcomes,technology,Azure,19,False,
+comp_outcomes,technology,Google Cloud,19,False,
+comp_outcomes,technology,Django,17,False,
+comp_outcomes,technology,GitHub,17,False,
+comp_outcomes,technology,Database Design,16,False,
+comp_outcomes,transferable,presentation skills,15,False,
+comp_outcomes,technology,DevOps,14,False,
+comp_outcomes,technology,GraphQL,12,False,
+comp_outcomes,technology,CI/CD,11,False,
+comp_outcomes,technology,Software Testing,10,False,
+comp_outcomes,technology,Artificial Intelligence,9,False,
+comp_outcomes,transferable,negotiation,8,False,
+comp_outcomes,technology,Cybersecurity,6,False,
+comp_outcomes,technology,Machine Learning,6,False,
+comp_outcomes,technology,Express.js,4,False,
+comp_outcomes,technology,Flask,3,False,
+comp_outcomes,technology,SQLite,3,True,COMP 3160
+comp_outcomes,transferable,research,3,True,COMP 3520; COMP 4910
+comp_outcomes,transferable,decision making,2,False,
+comp_outcomes,transferable,conflict resolution,1,False,
+comp_full,technology,SQL,536,True,COMP 3610
+comp_full,technology,JavaScript,506,True,COMP 2680
+comp_full,transferable,communication,390,True,COMP 1230; COMP 3160; COMP 3270; COMP 3450; COMP 3520
+comp_full,technology,HTML,365,True,COMP 2680
+comp_full,technology,Java,308,True,COMP 1130; COMP 1230; COMP 2230; COMP 3410
+comp_full,technology,React,268,False,
+comp_full,technology,CSS,263,True,COMP 2680
+comp_full,technology,Web Development,233,False,
+comp_full,technology,PHP,207,False,
+comp_full,transferable,problem solving,191,True,COMP 1130
+comp_full,technology,Git,181,False,
+comp_full,transferable,teamwork,172,True,COMP 3520
+comp_full,technology,MySQL,164,True,COMP 3610
+comp_full,technology,Python,151,True,COMP 2210
+comp_full,technology,C#,130,True,COMP 2210
+comp_full,technology,Agile,105,True,COMP 3520
+comp_full,technology,PostgreSQL,99,False,
+comp_full,technology,Angular,97,False,
+comp_full,technology,TypeScript,76,False,
+comp_full,transferable,analytical thinking,73,False,
+comp_full,technology,Node.js,67,False,
+comp_full,technology,REST API,64,False,
+comp_full,technology,AWS,57,False,
+comp_full,technology,Bootstrap,48,False,
+comp_full,technology,WordPress,41,False,
+comp_full,technology,Vue.js,38,False,
+comp_full,transferable,interpersonal communication,36,False,
+comp_full,technology,Docker,35,False,
+comp_full,technology,Scrum,35,False,
+comp_full,transferable,time management,35,False,
+comp_full,transferable,project management,35,True,COMP 3520; COMP 4910
+comp_full,technology,Kubernetes,33,False,
+comp_full,technology,JSON,31,False,
+comp_full,technology,C++,29,False,
+comp_full,transferable,leadership,27,True,COMP 3520
+comp_full,technology,MongoDB,26,False,
+comp_full,transferable,written communication,25,False,
+comp_full,transferable,critical thinking,23,True,COMP 1130; COMP 1230; COMP 2160; COMP 2680
+comp_full,transferable,oral communication,22,False,
+comp_full,technology,AJAX,21,False,
+comp_full,technology,XML,21,False,
+comp_full,technology,Azure,19,False,
+comp_full,technology,Google Cloud,19,False,
+comp_full,technology,Django,17,False,
+comp_full,technology,GitHub,17,False,
+comp_full,technology,Database Design,16,True,COMP 3610
+comp_full,transferable,presentation skills,15,False,
+comp_full,technology,DevOps,14,False,
+comp_full,technology,GraphQL,12,False,
+comp_full,technology,CI/CD,11,False,
+comp_full,technology,Software Testing,10,True,COMP 3520
+comp_full,technology,Artificial Intelligence,9,True,COMP 3710
+comp_full,transferable,negotiation,8,False,
+comp_full,technology,Cybersecurity,6,False,
+comp_full,technology,Machine Learning,6,True,COMP 3450; COMP 3710
+comp_full,technology,Express.js,4,False,
+comp_full,technology,Flask,3,False,
+comp_full,technology,SQLite,3,True,COMP 3160
+comp_full,transferable,research,3,True,COMP 3410; COMP 3520; COMP 4910
+comp_full,transferable,decision making,2,False,
+comp_full,transferable,conflict resolution,1,False,
