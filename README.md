@@ -469,3 +469,32 @@ Thompson Rivers University
 ## Project Status
 
 Research prototype under experimental evaluation.
+
+## Research Manuscript
+
+**Title:** SkillBridgeAI: Linking Computing Curriculum
+Evidence to Industry Competencies
+
+**Authors:** Ashima Bhasin and Sukhchandan
+
+Department of Computing Science,
+Thompson Rivers University, Canada.
+
+## End-to-End Case Study
+
+Run the synthetic web developer case study:
+
+python experiments/experiment_10_case_study.py
+
+## Supplementary Materials
+
+Supplementary research materials are prepared under
+research/supplementary/:
+
+- Supplementary A: Curriculum course inventory
+- Supplementary B: 12-case mapping audit
+- Supplementary C: Paired benchmark predictions
+
+The framework measures documented competency evidence,
+not individual proficiency or employment readiness.
+

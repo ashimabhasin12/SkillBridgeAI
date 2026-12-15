@@ -57,3 +57,10 @@ uploads/
 /final_research_figures.zip
 /tru_curriculum.csv
 /tru_curriculum_comp.csv
+
+# Local research transfer files
+/case_study_materials/
+/case_study_materials.zip
+/case_study_results.zip
+/curriculum_audit_files.zip
+/paired_prediction_results.zip
