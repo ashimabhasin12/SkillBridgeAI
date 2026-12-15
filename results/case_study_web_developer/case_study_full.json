@@ -1,0 +1,3663 @@
+{
+  "profile": {
+    "id": "SYN-WEB-001",
+    "synthetic": true,
+    "career": "web developer",
+    "resume": "HTML, CSS, JavaScript, SQL, Node.js, MongoDB, Git",
+    "courses": [
+      "COMP 2680",
+      "COMP 3610",
+      "COMP 4621"
+    ],
+    "weekly_hours": 10
+  },
+  "summary": {
+    "total_required_skills": 103,
+    "matched_count": 2,
+    "academic_only_count": 2,
+    "pending_verification_count": 3,
+    "missing_count": 96,
+    "resume_match_score": 2.33,
+    "combined_coverage_score": 4.65,
+    "candidate_inclusive_coverage": 8.53,
+    "unresolved_courses": [],
+    "recommendations": 101,
+    "estimated_hours": 398,
+    "weeks": 40,
+    "checks": {
+      "classification_complete": true,
+      "recommendations_cover_gaps": true,
+      "weekly_hours_respected": true,
+      "hours_reconciled": true
+    }
+  },
+  "analysis": {
+    "engine_version": "2.1",
+    "analysis_method": "competency_v2",
+    "occupation_uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+    "occupation": "web developer",
+    "total_required_skills": 103,
+    "resume_match_score": 2.33,
+    "academic_only_coverage": 2.33,
+    "combined_coverage_score": 4.65,
+    "candidate_inclusive_coverage": 8.53,
+    "matched_count": 2,
+    "academic_only_count": 2,
+    "pending_verification_count": 3,
+    "missing_count": 96,
+    "matched_skills": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+        "skill": "JavaScript",
+        "importance": "optional",
+        "weight": 1,
+        "status": "Student-reported evidence",
+        "evidence": "JavaScript",
+        "method": "Normalized exact alias",
+        "academic_sources": [
+          {
+            "course_code": "COMP 2680",
+            "course_name": "Website Design and Development",
+            "evidence": "JavaScript"
+          },
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "JavaScript"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+        "skill": "tools for software configuration management",
+        "importance": "essential",
+        "weight": 2,
+        "status": "Student-reported evidence",
+        "evidence": "Git",
+        "method": "Normalized exact alias",
+        "academic_sources": []
+      }
+    ],
+    "academic_only_skills": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+        "skill": "AJAX",
+        "importance": "optional",
+        "weight": 1,
+        "status": "Academic evidence only",
+        "academic_sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AJAX"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+        "skill": "computer programming",
+        "importance": "essential",
+        "weight": 2,
+        "status": "Academic evidence only",
+        "academic_sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AngularJS"
+          }
+        ]
+      }
+    ],
+    "pending_verification": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+        "skill": "CSS",
+        "importance": "optional",
+        "weight": 1,
+        "status": "Ambiguous alias candidate",
+        "evidence": [
+          {
+            "evidence": "CSS",
+            "candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "global_candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "skill_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+            "evidence_source": "Student-reported",
+            "method": "Ambiguous normalized alias"
+          },
+          {
+            "evidence": "CSS",
+            "candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "global_candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "course_code": "COMP 2680",
+            "skill_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+            "evidence_source": "COMP 2680",
+            "method": "Ambiguous normalized alias"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+        "skill": "implement front-end website design",
+        "importance": "essential",
+        "weight": 2,
+        "status": "Semantic candidate",
+        "evidence": [
+          {
+            "skill_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+            "skill": "implement front-end website design",
+            "aliases": "provide front-end website design\ndesign and develop front-end website",
+            "description": "Develop website layout and enhance user experience based on provided design concepts.",
+            "importance": "essential",
+            "evidence": "Web Design",
+            "evidence_source": "COMP 2680",
+            "method": "Occupation-specific MiniLM",
+            "semantic_similarity": 0.6689,
+            "score_margin": 0.0873,
+            "status": "Requires human verification"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+        "skill": "style sheet languages",
+        "importance": "essential",
+        "weight": 2,
+        "status": "Ambiguous alias candidate",
+        "evidence": [
+          {
+            "evidence": "CSS",
+            "candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "global_candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "skill_uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "evidence_source": "Student-reported",
+            "method": "Ambiguous normalized alias"
+          },
+          {
+            "evidence": "CSS",
+            "candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "global_candidate_uris": [
+              "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+              "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+            ],
+            "course_code": "COMP 2680",
+            "skill_uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "evidence_source": "COMP 2680",
+            "method": "Ambiguous normalized alias"
+          }
+        ]
+      }
+    ],
+    "missing_skills": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+        "skill": "ABAP",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+        "skill": "APL",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+        "skill": "ASP.NET",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+        "skill": "Ansible",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+        "skill": "Apache Maven",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+        "skill": "Assembly (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+        "skill": "C#",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+        "skill": "C++",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+        "skill": "COBOL",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+        "skill": "CoffeeScript",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+        "skill": "Common Lisp",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+        "skill": "Eclipse (integrated development environment software)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+        "skill": "Erlang",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+        "skill": "Groovy",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+        "skill": "Haskell",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+        "skill": "IBM WebSphere",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+        "skill": "ICT debugging tools",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+        "skill": "ICT security legislation",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+        "skill": "JSSS",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+        "skill": "Java (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+        "skill": "JavaScript Framework",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+        "skill": "Jenkins (tools for software configuration management)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a",
+        "skill": "Joomla",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+        "skill": "KDevelop",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1",
+        "skill": "LESS",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+        "skill": "Lisp",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+        "skill": "MATLAB",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+        "skill": "ML (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+        "skill": "Microsoft Visual C++",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+        "skill": "Objective-C",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+        "skill": "OpenEdge Advanced Business Language",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+        "skill": "PHP",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+        "skill": "Pascal (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+        "skill": "Perl",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+        "skill": "Prolog (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+        "skill": "Puppet (tools for software configuration management)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+        "skill": "Python (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+        "skill": "R",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+        "skill": "Ruby (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+        "skill": "SAP R3",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+        "skill": "SAS language",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+        "skill": "SPARK",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+        "skill": "STAF",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+        "skill": "Salt (tools for software configuration management)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+        "skill": "Sass",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+        "skill": "Scala",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+        "skill": "Scratch (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+        "skill": "Smalltalk (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+        "skill": "Swift (computer programming)",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+        "skill": "TypeScript",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+        "skill": "VBScript",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+        "skill": "Visual Basic",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5c66ce3a-658d-43b1-9d8d-0f39be6c0f2e",
+        "skill": "WebCMS",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+        "skill": "WildFly",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+        "skill": "WordPress",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+        "skill": "World Wide Web Consortium standards",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+        "skill": "Xcode",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b",
+        "skill": "adapt to changes in technological development plans",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+        "skill": "analyse software specifications",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290",
+        "skill": "augmented reality",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+        "skill": "collect customer feedback on applications",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+        "skill": "compose description for web elements",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/29154735-107a-4daa-a050-537f7707f34e",
+        "skill": "conduct content quality assurance",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32",
+        "skill": "content development processes",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+        "skill": "create flowchart diagram",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+        "skill": "debug software",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+        "skill": "design user interface",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+        "skill": "develop creative ideas",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5fd5c985-eaaa-47aa-8314-62359c54505a",
+        "skill": "develop digital content",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+        "skill": "develop software prototype",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e",
+        "skill": "domain name service",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/bb2b4485-2bad-402f-8517-44bf7d9afff4",
+        "skill": "implement anti-virus software",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+        "skill": "integrated development environment software",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+        "skill": "interpret technical texts",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+        "skill": "migrate existing data",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+        "skill": "object-oriented modelling",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6",
+        "skill": "software anomalies",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+        "skill": "translate requirements into visual design",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+        "skill": "use an application-specific interface",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+        "skill": "use automatic programming",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+        "skill": "use concurrent programming",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/16a00c69-9c74-4c37-96d7-6301d285e5ce",
+        "skill": "use e-services",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+        "skill": "use functional programming",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+        "skill": "use logic programming",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+        "skill": "use markup languages",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+        "skill": "use object-oriented programming",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
+        "skill": "use presentation software",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+        "skill": "use query languages",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+        "skill": "use software design patterns",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+        "skill": "use software libraries",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330",
+        "skill": "use word processing software",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+        "skill": "utilise computer-aided software engineering tools",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+        "skill": "web application security threats",
+        "importance": "optional",
+        "weight": 1,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+        "skill": "web based collaborative platforms",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+        "skill": "web programming",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+        "skill": "web services",
+        "importance": "essential",
+        "weight": 2,
+        "status": "No matching evidence"
+      }
+    ],
+    "ambiguous_evidence": {
+      "student": [
+        {
+          "evidence": "CSS",
+          "candidate_uris": [
+            "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+          ],
+          "global_candidate_uris": [
+            "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "evidence": "CSS",
+          "candidate_uris": [
+            "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+          ],
+          "global_candidate_uris": [
+            "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+            "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+          ],
+          "course_code": "COMP 2680"
+        }
+      ]
+    },
+    "unmatched_evidence": {
+      "student": [
+        {
+          "evidence": "HTML",
+          "best_similarity": 0.5113,
+          "reason": "Low or ambiguous semantic similarity"
+        },
+        {
+          "evidence": "SQL",
+          "best_similarity": 0.4905,
+          "reason": "Low or ambiguous semantic similarity"
+        },
+        {
+          "evidence": "Node.js",
+          "best_similarity": 0.5093,
+          "reason": "Low or ambiguous semantic similarity"
+        },
+        {
+          "evidence": "MongoDB",
+          "best_similarity": 0.2604,
+          "reason": "Low or ambiguous semantic similarity"
+        }
+      ],
+      "academic": [
+        {
+          "evidence": "HTML",
+          "best_similarity": 0.5113,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 2680"
+        },
+        {
+          "evidence": "SQL",
+          "best_similarity": 0.4905,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 3610"
+        },
+        {
+          "evidence": "Database Design",
+          "best_similarity": 0.4098,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 3610"
+        },
+        {
+          "evidence": "Relational Databases",
+          "best_similarity": 0.541,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 3610"
+        },
+        {
+          "evidence": "Node.js",
+          "best_similarity": 0.5093,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 4621"
+        },
+        {
+          "evidence": "MongoDB",
+          "best_similarity": 0.2604,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 4621"
+        },
+        {
+          "evidence": "XML",
+          "best_similarity": 0.5486,
+          "reason": "Low or ambiguous semantic similarity",
+          "course_code": "COMP 4621"
+        }
+      ]
+    },
+    "resume_skills": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+        "skill": "JavaScript",
+        "aliases": "Client-side JavaScript\nLive Script\nEscript\nCSJS\nMocha\nServer-side JavaScript",
+        "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in JavaScript.",
+        "importance": "optional",
+        "evidence": "JavaScript",
+        "evidence_source": "Student-reported",
+        "method": "Normalized exact alias",
+        "semantic_similarity": null
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+        "skill": "tools for software configuration management",
+        "aliases": "tools for software version control\nRudder\nNOC\nOCS Inventory NG with GLPI\nBcfg2\nRundeck\nSynctool\nSmartFrog\nCFEngine\nLocal ConFiGuration system\nsource control\nRadmind\ncdist\nQuattor\nISconf\nrevision control\nNixOS\ngit\nPIKT\nsoftware tools for version control\nOpen pc server integration",
+        "description": "The software programs to perform configuration identification, control, status accounting and audit, such as CVS, ClearCase, Subversion, GIT and TortoiseSVN perform this management.",
+        "importance": "essential",
+        "evidence": "Git",
+        "evidence_source": "Student-reported",
+        "method": "Normalized exact alias",
+        "semantic_similarity": null
+      }
+    ],
+    "academic_skills": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+        "sources": [
+          {
+            "course_code": "COMP 2680",
+            "course_name": "Website Design and Development",
+            "evidence": "JavaScript"
+          },
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "JavaScript"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+        "sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AJAX"
+          }
+        ]
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+        "sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AngularJS"
+          }
+        ]
+      }
+    ],
+    "courses": [
+      {
+        "course_code": "COMP 2680",
+        "course_name": "Website Design and Development",
+        "competencies": "HTML, CSS, JavaScript, Web Design"
+      },
+      {
+        "course_code": "COMP 3610",
+        "course_name": "Database Systems",
+        "competencies": "SQL, Database Design, Relational Databases"
+      },
+      {
+        "course_code": "COMP 4621",
+        "course_name": "Web-Based Information Systems",
+        "competencies": "Node.js, MongoDB, AJAX, JavaScript, XML, AngularJS"
+      }
+    ],
+    "unresolved_courses": [],
+    "semantic_enabled": true,
+    "semantic_threshold": 0.65,
+    "semantic_margin": 0.05,
+    "execution_time": 19.7233,
+    "limitations": [
+      "Reported skills do not prove proficiency.",
+      "Academic coverage does not prove mastery.",
+      "Semantic and ambiguous alias candidates require verification.",
+      "Candidate-inclusive coverage counts possible concept links, not confirmed distinct competencies; ambiguous aliases may contribute multiple candidates.",
+      "Missing evidence does not prove missing ability.",
+      "University mappings remain provisional."
+    ]
+  },
+  "recommendation_output": {
+    "engine_version": "2.1",
+    "occupation": "web developer",
+    "occupation_uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+    "total_recommendations": 101,
+    "high_priority_count": 25,
+    "recommendations": [
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+        "skill": "implement front-end website design",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Verify candidate match",
+        "recommended_action": "Review the original evidence and complete a targeted assessment before accepting the match.",
+        "practical_activity": "Complete a small practical task demonstrating implement front-end website design. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 2,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+        "skill": "style sheet languages",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Verify candidate match",
+        "recommended_action": "Review the original evidence and complete a targeted assessment before accepting the match.",
+        "practical_activity": "Complete a small practical task demonstrating style sheet languages. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 2,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+        "skill": "computer programming",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Apply academic knowledge",
+        "recommended_action": "Demonstrate the academic competency through practical implementation.",
+        "practical_activity": "Complete a small practical task demonstrating computer programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AngularJS"
+          }
+        ],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+        "skill": "analyse software specifications",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating analyse software specifications. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+        "skill": "collect customer feedback on applications",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating collect customer feedback on applications. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32",
+        "skill": "content development processes",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating content development processes. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+        "skill": "create flowchart diagram",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating create flowchart diagram. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+        "skill": "debug software",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating debug software. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5fd5c985-eaaa-47aa-8314-62359c54505a",
+        "skill": "develop digital content",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating develop digital content. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+        "skill": "develop software prototype",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating develop software prototype. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e",
+        "skill": "domain name service",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating domain name service. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+        "skill": "ICT debugging tools",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating ICT debugging tools. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+        "skill": "integrated development environment software",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating integrated development environment software. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+        "skill": "interpret technical texts",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating interpret technical texts. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a",
+        "skill": "Joomla",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Joomla. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+        "skill": "translate requirements into visual design",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating translate requirements into visual design. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+        "skill": "use an application-specific interface",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use an application-specific interface. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/16a00c69-9c74-4c37-96d7-6301d285e5ce",
+        "skill": "use e-services",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use e-services. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+        "skill": "use markup languages",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use markup languages. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+        "skill": "use software design patterns",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use software design patterns. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+        "skill": "use software libraries",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use software libraries. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+        "skill": "web based collaborative platforms",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating web based collaborative platforms. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+        "skill": "web programming",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating web programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+        "skill": "web services",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating web services. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+        "skill": "World Wide Web Consortium standards",
+        "importance": "essential",
+        "priority": "High",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating World Wide Web Consortium standards. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+        "skill": "CSS",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Verify candidate match",
+        "recommended_action": "Review the original evidence and complete a targeted assessment before accepting the match.",
+        "practical_activity": "Build a responsive webpage using Flexbox and Grid.",
+        "learning_resource": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+        "canadian_demand_evidence": [
+          {
+            "competency": "Cascading Style Sheets (CSS)",
+            "category": "Software Skill",
+            "job_postings": 8568,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 2,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+        "skill": "AJAX",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Apply academic knowledge",
+        "recommended_action": "Demonstrate the academic competency through practical implementation.",
+        "practical_activity": "Complete a small practical task demonstrating AJAX. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [
+          {
+            "course_code": "COMP 4621",
+            "course_name": "Web-Based Information Systems",
+            "evidence": "AJAX"
+          }
+        ],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+        "skill": "ABAP",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating ABAP. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b",
+        "skill": "adapt to changes in technological development plans",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating adapt to changes in technological development plans. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+        "skill": "Ansible",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Ansible. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+        "skill": "Apache Maven",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Apache Maven. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+        "skill": "APL",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating APL. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+        "skill": "ASP.NET",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating ASP.NET. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+        "skill": "Assembly (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Assembly (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290",
+        "skill": "augmented reality",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating augmented reality. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+        "skill": "C#",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating C#. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [
+          {
+            "competency": "C# (Programming Language)",
+            "category": "Software Skill",
+            "job_postings": 10734,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+        "skill": "C++",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating C++. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [
+          {
+            "competency": "C++ (Programming Language)",
+            "category": "Software Skill",
+            "job_postings": 9078,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+        "skill": "COBOL",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating COBOL. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+        "skill": "CoffeeScript",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating CoffeeScript. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+        "skill": "Common Lisp",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Common Lisp. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+        "skill": "compose description for web elements",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating compose description for web elements. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/29154735-107a-4daa-a050-537f7707f34e",
+        "skill": "conduct content quality assurance",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating conduct content quality assurance. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+        "skill": "design user interface",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating design user interface. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+        "skill": "develop creative ideas",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating develop creative ideas. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+        "skill": "Eclipse (integrated development environment software)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Eclipse (integrated development environment software). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+        "skill": "Erlang",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Erlang. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+        "skill": "Groovy",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Groovy. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+        "skill": "Haskell",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Haskell. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+        "skill": "IBM WebSphere",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating IBM WebSphere. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+        "skill": "ICT security legislation",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating ICT security legislation. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/bb2b4485-2bad-402f-8517-44bf7d9afff4",
+        "skill": "implement anti-virus software",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating implement anti-virus software. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+        "skill": "Java (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Build an object-oriented application with unit tests.",
+        "learning_resource": "https://dev.java/learn/",
+        "canadian_demand_evidence": [
+          {
+            "competency": "Java (Programming Language)",
+            "category": "Hard Skill",
+            "job_postings": 17242,
+            "source_file": "canada_hard_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          },
+          {
+            "competency": "Java (Programming Language)",
+            "category": "Software Skill",
+            "job_postings": 17242,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+        "skill": "JavaScript Framework",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating JavaScript Framework. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+        "skill": "Jenkins (tools for software configuration management)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Jenkins (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+        "skill": "JSSS",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating JSSS. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+        "skill": "KDevelop",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating KDevelop. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1",
+        "skill": "LESS",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating LESS. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+        "skill": "Lisp",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Lisp. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+        "skill": "MATLAB",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating MATLAB. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+        "skill": "Microsoft Visual C++",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Microsoft Visual C++. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+        "skill": "migrate existing data",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating migrate existing data. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+        "skill": "ML (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating ML (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+        "skill": "object-oriented modelling",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating object-oriented modelling. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+        "skill": "Objective-C",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Objective-C. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+        "skill": "OpenEdge Advanced Business Language",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating OpenEdge Advanced Business Language. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+        "skill": "Pascal (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Pascal (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+        "skill": "Perl",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Perl. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+        "skill": "PHP",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating PHP. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+        "skill": "Prolog (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Prolog (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+        "skill": "Puppet (tools for software configuration management)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Puppet (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+        "skill": "Python (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Build a Python program that processes a dataset and includes automated tests.",
+        "learning_resource": "https://docs.python.org/3/tutorial/",
+        "canadian_demand_evidence": [
+          {
+            "competency": "Python (Programming Language)",
+            "category": "Hard Skill",
+            "job_postings": 22528,
+            "source_file": "canada_hard_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          },
+          {
+            "competency": "Python (Programming Language)",
+            "category": "Software Skill",
+            "job_postings": 22528,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+        "skill": "R",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating R. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+        "skill": "Ruby (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Ruby (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+        "skill": "Salt (tools for software configuration management)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Salt (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+        "skill": "SAP R3",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating SAP R3. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+        "skill": "SAS language",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating SAS language. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+        "skill": "Sass",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Sass. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+        "skill": "Scala",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Scala. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+        "skill": "Scratch (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Scratch (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+        "skill": "Smalltalk (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Smalltalk (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6",
+        "skill": "software anomalies",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating software anomalies. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+        "skill": "SPARK",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating SPARK. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+        "skill": "STAF",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating STAF. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+        "skill": "Swift (computer programming)",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Swift (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+        "skill": "TypeScript",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating TypeScript. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [
+          {
+            "competency": "TypeScript",
+            "category": "Software Skill",
+            "job_postings": 12202,
+            "source_file": "canada_software_skills.csv",
+            "filter_status": "Pending confirmation",
+            "source": "LMIC Canadian Job Trends Dashboard"
+          }
+        ],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+        "skill": "use automatic programming",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use automatic programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+        "skill": "use concurrent programming",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use concurrent programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+        "skill": "use functional programming",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use functional programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+        "skill": "use logic programming",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use logic programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+        "skill": "use object-oriented programming",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use object-oriented programming. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
+        "skill": "use presentation software",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use presentation software. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+        "skill": "use query languages",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use query languages. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330",
+        "skill": "use word processing software",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating use word processing software. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+        "skill": "utilise computer-aided software engineering tools",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating utilise computer-aided software engineering tools. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+        "skill": "VBScript",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating VBScript. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+        "skill": "Visual Basic",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Visual Basic. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+        "skill": "web application security threats",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating web application security threats. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/5c66ce3a-658d-43b1-9d8d-0f39be6c0f2e",
+        "skill": "WebCMS",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating WebCMS. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+        "skill": "WildFly",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating WildFly. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+        "skill": "WordPress",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating WordPress. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      },
+      {
+        "skill_uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+        "skill": "Xcode",
+        "importance": "optional",
+        "priority": "Medium",
+        "recommendation_type": "Assess or develop competency",
+        "recommended_action": "Assess existing ability first. If necessary, complete targeted learning and practical training.",
+        "practical_activity": "Complete a small practical task demonstrating Xcode. Document the implementation and evaluate the result against explicit criteria.",
+        "learning_resource": null,
+        "canadian_demand_evidence": [],
+        "academic_sources": [],
+        "estimated_hours": 4,
+        "estimated_hours_validated": false,
+        "demand_weighted_priority": false
+      }
+    ],
+    "demand_weighting_enabled": false,
+    "execution_time": 0.0296,
+    "limitations": [
+      "Canadian dataset filters remain unconfirmed.",
+      "Posting counts are not combined.",
+      "Learning durations are planning estimates.",
+      "Recommendations do not establish proficiency.",
+      "Missing evidence does not prove missing ability."
+    ]
+  },
+  "roadmap": {
+    "total_weeks": 40,
+    "hours_per_week": 10,
+    "total_estimated_hours": 398,
+    "weeks": [
+      {
+        "week": 1,
+        "activities": [
+          {
+            "skill": "implement front-end website design",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating implement front-end website design. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "style sheet languages",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating style sheet languages. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "computer programming",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating computer programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "analyse software specifications",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating analyse software specifications. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 2,
+        "activities": [
+          {
+            "skill": "analyse software specifications",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating analyse software specifications. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "collect customer feedback on applications",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating collect customer feedback on applications. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "content development processes",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating content development processes. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 3,
+        "activities": [
+          {
+            "skill": "create flowchart diagram",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating create flowchart diagram. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "debug software",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating debug software. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "develop digital content",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating develop digital content. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 4,
+        "activities": [
+          {
+            "skill": "develop digital content",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating develop digital content. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "develop software prototype",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating develop software prototype. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "domain name service",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating domain name service. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 5,
+        "activities": [
+          {
+            "skill": "ICT debugging tools",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating ICT debugging tools. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "integrated development environment software",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating integrated development environment software. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "interpret technical texts",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating interpret technical texts. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 6,
+        "activities": [
+          {
+            "skill": "interpret technical texts",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating interpret technical texts. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "Joomla",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating Joomla. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "translate requirements into visual design",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating translate requirements into visual design. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 7,
+        "activities": [
+          {
+            "skill": "use an application-specific interface",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use an application-specific interface. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use e-services",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use e-services. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use markup languages",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use markup languages. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 8,
+        "activities": [
+          {
+            "skill": "use markup languages",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use markup languages. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "use software design patterns",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use software design patterns. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use software libraries",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating use software libraries. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 9,
+        "activities": [
+          {
+            "skill": "web based collaborative platforms",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating web based collaborative platforms. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "web programming",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating web programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "web services",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating web services. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 10,
+        "activities": [
+          {
+            "skill": "web services",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating web services. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "World Wide Web Consortium standards",
+            "priority": "High",
+            "activity": "Complete a small practical task demonstrating World Wide Web Consortium standards. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "CSS",
+            "priority": "Medium",
+            "activity": "Build a responsive webpage using Flexbox and Grid.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "AJAX",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating AJAX. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 11,
+        "activities": [
+          {
+            "skill": "AJAX",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating AJAX. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "ABAP",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating ABAP. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "adapt to changes in technological development plans",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating adapt to changes in technological development plans. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 12,
+        "activities": [
+          {
+            "skill": "Ansible",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Ansible. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Apache Maven",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Apache Maven. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "APL",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating APL. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 13,
+        "activities": [
+          {
+            "skill": "APL",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating APL. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "ASP.NET",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating ASP.NET. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Assembly (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Assembly (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 14,
+        "activities": [
+          {
+            "skill": "augmented reality",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating augmented reality. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "C#",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating C#. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "C++",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating C++. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 15,
+        "activities": [
+          {
+            "skill": "C++",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating C++. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "COBOL",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating COBOL. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "CoffeeScript",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating CoffeeScript. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 16,
+        "activities": [
+          {
+            "skill": "Common Lisp",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Common Lisp. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "compose description for web elements",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating compose description for web elements. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "conduct content quality assurance",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating conduct content quality assurance. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 17,
+        "activities": [
+          {
+            "skill": "conduct content quality assurance",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating conduct content quality assurance. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "design user interface",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating design user interface. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "develop creative ideas",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating develop creative ideas. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 18,
+        "activities": [
+          {
+            "skill": "Eclipse (integrated development environment software)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Eclipse (integrated development environment software). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Erlang",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Erlang. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Groovy",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Groovy. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 19,
+        "activities": [
+          {
+            "skill": "Groovy",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Groovy. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "Haskell",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Haskell. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "IBM WebSphere",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating IBM WebSphere. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 20,
+        "activities": [
+          {
+            "skill": "ICT security legislation",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating ICT security legislation. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "implement anti-virus software",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating implement anti-virus software. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Java (computer programming)",
+            "priority": "Medium",
+            "activity": "Build an object-oriented application with unit tests.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 21,
+        "activities": [
+          {
+            "skill": "Java (computer programming)",
+            "priority": "Medium",
+            "activity": "Build an object-oriented application with unit tests.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "JavaScript Framework",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating JavaScript Framework. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Jenkins (tools for software configuration management)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Jenkins (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 22,
+        "activities": [
+          {
+            "skill": "JSSS",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating JSSS. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "KDevelop",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating KDevelop. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "LESS",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating LESS. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 23,
+        "activities": [
+          {
+            "skill": "LESS",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating LESS. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "Lisp",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Lisp. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "MATLAB",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating MATLAB. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 24,
+        "activities": [
+          {
+            "skill": "Microsoft Visual C++",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Microsoft Visual C++. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "migrate existing data",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating migrate existing data. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "ML (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating ML (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 25,
+        "activities": [
+          {
+            "skill": "ML (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating ML (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "object-oriented modelling",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating object-oriented modelling. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Objective-C",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Objective-C. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 26,
+        "activities": [
+          {
+            "skill": "OpenEdge Advanced Business Language",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating OpenEdge Advanced Business Language. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Pascal (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Pascal (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Perl",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Perl. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 27,
+        "activities": [
+          {
+            "skill": "Perl",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Perl. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "PHP",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating PHP. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Prolog (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Prolog (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 28,
+        "activities": [
+          {
+            "skill": "Puppet (tools for software configuration management)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Puppet (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Python (computer programming)",
+            "priority": "Medium",
+            "activity": "Build a Python program that processes a dataset and includes automated tests.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "R",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating R. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 29,
+        "activities": [
+          {
+            "skill": "R",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating R. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "Ruby (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Ruby (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Salt (tools for software configuration management)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Salt (tools for software configuration management). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 30,
+        "activities": [
+          {
+            "skill": "SAP R3",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating SAP R3. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "SAS language",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating SAS language. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Sass",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Sass. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 31,
+        "activities": [
+          {
+            "skill": "Sass",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Sass. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "Scala",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Scala. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Scratch (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Scratch (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 32,
+        "activities": [
+          {
+            "skill": "Smalltalk (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Smalltalk (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "software anomalies",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating software anomalies. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "SPARK",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating SPARK. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 33,
+        "activities": [
+          {
+            "skill": "SPARK",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating SPARK. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "STAF",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating STAF. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Swift (computer programming)",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Swift (computer programming). Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 34,
+        "activities": [
+          {
+            "skill": "TypeScript",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating TypeScript. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use automatic programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use automatic programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use concurrent programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use concurrent programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 35,
+        "activities": [
+          {
+            "skill": "use concurrent programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use concurrent programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "use functional programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use functional programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use logic programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use logic programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 36,
+        "activities": [
+          {
+            "skill": "use object-oriented programming",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use object-oriented programming. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use presentation software",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use presentation software. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "use query languages",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use query languages. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 37,
+        "activities": [
+          {
+            "skill": "use query languages",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use query languages. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "use word processing software",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating use word processing software. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "utilise computer-aided software engineering tools",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating utilise computer-aided software engineering tools. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 38,
+        "activities": [
+          {
+            "skill": "VBScript",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating VBScript. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Visual Basic",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Visual Basic. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "web application security threats",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating web application security threats. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 39,
+        "activities": [
+          {
+            "skill": "web application security threats",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating web application security threats. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 2
+          },
+          {
+            "skill": "WebCMS",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating WebCMS. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "WildFly",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating WildFly. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 10
+      },
+      {
+        "week": 40,
+        "activities": [
+          {
+            "skill": "WordPress",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating WordPress. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          },
+          {
+            "skill": "Xcode",
+            "priority": "Medium",
+            "activity": "Complete a small practical task demonstrating Xcode. Document the implementation and evaluate the result against explicit criteria.",
+            "allocated_hours": 4
+          }
+        ],
+        "total_hours": 8
+      }
+    ],
+    "duration_validated": false
+  }
+}

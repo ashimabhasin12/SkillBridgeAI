@@ -1,0 +1,20 @@
+{
+  "total_required_skills": 103,
+  "matched_count": 2,
+  "academic_only_count": 2,
+  "pending_verification_count": 3,
+  "missing_count": 96,
+  "resume_match_score": 2.33,
+  "combined_coverage_score": 4.65,
+  "candidate_inclusive_coverage": 8.53,
+  "unresolved_courses": [],
+  "recommendations": 101,
+  "estimated_hours": 398,
+  "weeks": 40,
+  "checks": {
+    "classification_complete": true,
+    "recommendations_cover_gaps": true,
+    "weekly_hours_respected": true,
+    "hours_reconciled": true
+  }
+}
