@@ -6,7 +6,7 @@ from .canada_demand_engine import CanadaDemandEngine
 
 class RecommendationEngineV2:
 
-    VERSION = "2.0"
+    VERSION = "2.1"
 
     LEARNING_RESOURCES = {
         "python": "https://docs.python.org/3/tutorial/",
@@ -118,7 +118,7 @@ class RecommendationEngineV2:
         groups = [
             (
                 report.get("pending_verification", []),
-                "Verify semantic match"
+                "Verify candidate match"
             ),
             (
                 report.get("academic_only_skills", []),
@@ -166,7 +166,7 @@ class RecommendationEngineV2:
                     skill
                 )
 
-                if recommendation_type == "Verify semantic match":
+                if recommendation_type == "Verify candidate match":
 
                     action = (
                         "Review the original evidence "
@@ -208,14 +208,14 @@ class RecommendationEngineV2:
                         item.get("academic_sources", []),
                     "estimated_hours":
                         2 if recommendation_type ==
-                        "Verify semantic match"
+                        "Verify candidate match"
                         else 4,
                     "estimated_hours_validated": False,
                     "demand_weighted_priority": False
                 })
 
         type_order = {
-            "Verify semantic match": 0,
+            "Verify candidate match": 0,
             "Apply academic knowledge": 1,
             "Assess or develop competency": 2
         }

@@ -14,7 +14,7 @@ DB_PATH = ROOT / "database" / "skillbridge.db"
 
 class GapAnalyzerV2:
 
-    VERSION = "2.0"
+    VERSION = "2.1"
 
     def __init__(self):
 
@@ -194,6 +194,20 @@ class GapAnalyzerV2:
             for item in semantic_candidates
         }
 
+        # Preserve unresolved exact-alias collisions as review candidates.
+        ambiguous_by_uri = {}
+        for source, items in (
+            ("Student-reported", resume_result["ambiguous_matches"]),
+            ("Academic", academic_ambiguous),
+        ):
+            for item in items:
+                for uri in item["candidate_uris"]:
+                    ambiguous_by_uri.setdefault(uri, []).append({
+                        **item, "skill_uri": uri,
+                        "evidence_source": item.get("course_code", source),
+                        "method": "Ambiguous normalized alias"
+                    })
+
         matched = []
         academic_only = []
         pending_verification = []
@@ -246,16 +260,17 @@ class GapAnalyzerV2:
 
                 academic_weight += weight
 
-            elif uri in candidate_uris:
+            elif uri in candidate_uris or uri in ambiguous_by_uri:
 
                 pending_verification.append({
                     **record,
-                    "status": "Semantic candidate",
+                    "status": ("Ambiguous alias candidate" if uri in ambiguous_by_uri
+                               else "Semantic candidate"),
                     "evidence": [
                         item
                         for item in semantic_candidates
                         if item["skill_uri"] == uri
-                    ]
+                    ] + ambiguous_by_uri.get(uri, [])
                 })
 
                 candidate_weight += weight
@@ -388,7 +403,8 @@ class GapAnalyzerV2:
             "limitations": [
                 "Reported skills do not prove proficiency.",
                 "Academic coverage does not prove mastery.",
-                "Semantic candidates require verification.",
+                "Semantic and ambiguous alias candidates require verification.",
+                "Candidate-inclusive coverage counts possible concept links, not confirmed distinct competencies; ambiguous aliases may contribute multiple candidates.",
                 "Missing evidence does not prove missing ability.",
                 "University mappings remain provisional."
             ]
